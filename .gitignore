@@ -1,0 +1,5 @@
+KNN/數字數據集/手写数字识别.csv
+KNN/數字數據集/model/手寫數字識別.pkl
+
+# optional: ignore all pkl models
+*.pkl
